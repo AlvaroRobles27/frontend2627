@@ -26,21 +26,34 @@ header > nav > ul{
     background-color: #a84747;
     list-style-type: none;
     margin-bottom: 10px;
-   
     display: flex;
     justify-content: space-evenly;
 }
 
-#myprojects > div{
-    background-color: #38a8ac;
+#my-projects > div {
+    background-color: #a82121;
     display: flex;
-    border: 1px solid #479e73;
+    border: 1px solid #0077ff;
 }
 
-#myprojects > div > div{
-    background-color: #ff6565;
-    border: 1px solid #f1e753;
-    width: 150px;
-    height: 150px;
+
+#my-projects>div>div:nth-child(even) {
+    background-color: #0afff3;
+    border: 1px solid #000;
+    width: 250px;
+    height: 250px;
     margin: 10px;
+    background-image: url(../images/balondor.png);
+    background-size:cover;
 }
+
+
+#my-projects>div>div:nth-child(odd) {
+    background-color: #0afff3;
+    border: 1px solid #000;
+    width: 250px;
+    height: 250px;
+    margin: 10px;
+    background-image: url(../images/floren.png);
+}
+
