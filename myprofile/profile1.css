@@ -17,9 +17,9 @@ main{
 }
 
 #header-pic{
-    width: 50px;
-    height: 50px;
-    border: 5px solid #0077ff;
+    width: 20%;
+    height: 30%;
+    border: 50% solid #0077ff;
     border-radius: 50%;
 }
 header > nav > ul{
@@ -34,6 +34,8 @@ header > nav > ul{
     background-color: #a82121;
     display: flex;
     border: 1px solid #0077ff;
+
+    justify-content: space-between;
 }
 
 
@@ -57,3 +59,8 @@ header > nav > ul{
     background-image: url(../images/floren.png);
 }
 
+.project{
+    flex-grow: 1;
+    flex-basis: 0;
+    flex-shrink: 1;
+}
