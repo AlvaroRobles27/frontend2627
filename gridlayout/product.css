@@ -1,12 +1,28 @@
-
-#product-grid-container{
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr 1fr;
+/* Centrar todo el contenido de la página */
+body {
+    text-align: center;
 }
-.product{
+
+#product-grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(200px, 1fr));
+    grid-template-rows: repeat(2, minmax(300px, 1fr));
+    gap: 10px;
+}
+
+/* Flexbox en cada tarjeta */
+.product {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     background-color: aliceblue;
     border: 1px solid grey;
     padding: 10px;
+}
 
+/* Imágenes más pequeñas */
+.product img {
+    width: 60%;
+    height: auto;
 }
